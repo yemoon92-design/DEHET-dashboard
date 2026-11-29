@@ -1,51 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-10-20",
-      "ticker": "KRW-A",
-      "score": 8,
-      "entry_price": 128.0,
-      "return_1d": -0.78,
-      "return_3d": -0.78,
-      "return_5d": -5.47
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "KRW-RAY",
-      "score": 8,
-      "entry_price": 2553.0,
-      "return_1d": 2.78,
-      "return_3d": -3.02,
-      "return_5d": -3.21
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "KRW-ERA",
-      "score": 7,
-      "entry_price": 96.0,
-      "return_1d": -0.21,
-      "return_3d": -5.83,
-      "return_5d": 8.33
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "KRW-STX",
-      "score": 7,
-      "entry_price": 478.0,
-      "return_1d": -0.63,
-      "return_3d": -8.37,
-      "return_5d": -14.85
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "KRW-PYTH",
-      "score": 7,
-      "entry_price": 96.9,
-      "return_1d": 9.39,
-      "return_3d": -0.1,
-      "return_5d": -1.96
-    },
-    {
       "date": "2026-10-21",
       "ticker": "KRW-MEW",
       "score": 8,
@@ -1796,6 +1751,51 @@
       "ticker": "KRW-SNT",
       "score": 7,
       "entry_price": 7.67,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "KRW-CFG",
+      "score": 7,
+      "entry_price": 82.7,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "KRW-BTT",
+      "score": 7,
+      "entry_price": 0.000415,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "KRW-BABY",
+      "score": 7,
+      "entry_price": 13.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "KRW-ELSA",
+      "score": 6,
+      "entry_price": 149.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "KRW-ERA",
+      "score": 6,
+      "entry_price": 94.3,
       "return_1d": null,
       "return_3d": null,
       "return_5d": null
