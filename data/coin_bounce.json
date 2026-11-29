@@ -3,33 +3,6 @@
     {
       "date": "2026-10-03",
       "type": "bounce",
-      "ticker": "PENGU",
-      "consecutive_red": 3,
-      "gain_pct": 49.9,
-      "rise_pct": 1.65,
-      "current_price": 12.3
-    },
-    {
-      "date": "2026-10-03",
-      "type": "bounce",
-      "ticker": "ICP",
-      "consecutive_red": 3,
-      "gain_pct": 44.3,
-      "rise_pct": 2.51,
-      "current_price": 4574.0
-    },
-    {
-      "date": "2026-10-03",
-      "type": "bounce",
-      "ticker": "ENS",
-      "consecutive_red": 3,
-      "gain_pct": 38.5,
-      "rise_pct": 1.14,
-      "current_price": 9335.0
-    },
-    {
-      "date": "2026-10-03",
-      "type": "bounce",
       "ticker": "POL",
       "consecutive_red": 3,
       "gain_pct": 38.2,
@@ -1799,6 +1772,33 @@
       "gain_pct": 84.7,
       "rise_pct": 14.91,
       "current_price": 68.6
+    },
+    {
+      "date": "2026-11-29",
+      "type": "bounce",
+      "ticker": "MEGA",
+      "consecutive_red": 9,
+      "gain_pct": 44.8,
+      "rise_pct": 0.79,
+      "current_price": 50.9
+    },
+    {
+      "date": "2026-11-29",
+      "type": "bounce",
+      "ticker": "MMT",
+      "consecutive_red": 3,
+      "gain_pct": 237.1,
+      "rise_pct": 13.37,
+      "current_price": 195.0
+    },
+    {
+      "date": "2026-11-29",
+      "type": "bounce",
+      "ticker": "HP",
+      "consecutive_red": 3,
+      "gain_pct": 24.1,
+      "rise_pct": 0.23,
+      "current_price": 8.65
     }
   ]
 }
