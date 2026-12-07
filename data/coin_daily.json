@@ -1,51 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-10-28",
-      "ticker": "KRW-ETH",
-      "score": 7,
-      "entry_price": 3156000.0,
-      "return_1d": -1.68,
-      "return_3d": -4.56,
-      "return_5d": -1.55
-    },
-    {
-      "date": "2026-10-28",
-      "ticker": "KRW-ANIME",
-      "score": 7,
-      "entry_price": 4.09,
-      "return_1d": -8.56,
-      "return_3d": -7.58,
-      "return_5d": -11.0
-    },
-    {
-      "date": "2026-10-28",
-      "ticker": "KRW-NEAR",
-      "score": 7,
-      "entry_price": 6320.0,
-      "return_1d": -6.09,
-      "return_3d": -8.62,
-      "return_5d": -8.39
-    },
-    {
-      "date": "2026-10-28",
-      "ticker": "KRW-SOL",
-      "score": 7,
-      "entry_price": 136200.0,
-      "return_1d": -1.69,
-      "return_3d": -4.99,
-      "return_5d": -5.43
-    },
-    {
-      "date": "2026-10-28",
-      "ticker": "KRW-TREE",
-      "score": 7,
-      "entry_price": 52.1,
-      "return_1d": -7.1,
-      "return_3d": -4.22,
-      "return_5d": -9.02
-    },
-    {
       "date": "2026-10-29",
       "ticker": "KRW-CPOOL",
       "score": 8,
@@ -1796,6 +1751,51 @@
       "ticker": "KRW-ELSA",
       "score": 7,
       "entry_price": 118.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "KRW-ELSA",
+      "score": 8,
+      "entry_price": 137.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "KRW-BIRB",
+      "score": 8,
+      "entry_price": 78.6,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "KRW-ETH",
+      "score": 7,
+      "entry_price": 2011000.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "KRW-USDS",
+      "score": 7,
+      "entry_price": 3360.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "KRW-PIEVERSE",
+      "score": 7,
+      "entry_price": 4936.0,
       "return_1d": null,
       "return_3d": null,
       "return_5d": null
