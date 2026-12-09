@@ -3,15 +3,6 @@
     {
       "date": "2026-10-12",
       "type": "bounce",
-      "ticker": "SOON",
-      "consecutive_red": 3,
-      "gain_pct": 75.7,
-      "rise_pct": 1.2,
-      "current_price": 421.0
-    },
-    {
-      "date": "2026-10-12",
-      "type": "bounce",
       "ticker": "PYTH",
       "consecutive_red": 3,
       "gain_pct": 41.8,
@@ -1799,6 +1790,15 @@
       "gain_pct": 22.4,
       "rise_pct": 5.0,
       "current_price": 69.3
+    },
+    {
+      "date": "2026-12-09",
+      "type": "bounce",
+      "ticker": "O",
+      "consecutive_red": 3,
+      "gain_pct": 112.1,
+      "rise_pct": 0.69,
+      "current_price": 1163.0
     }
   ]
 }
