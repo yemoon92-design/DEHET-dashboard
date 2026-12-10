@@ -1,51 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-10-31",
-      "ticker": "KRW-TREE",
-      "score": 8,
-      "entry_price": 50.3,
-      "return_1d": -4.17,
-      "return_3d": -10.54,
-      "return_5d": -8.55
-    },
-    {
-      "date": "2026-10-31",
-      "ticker": "KRW-MTL",
-      "score": 8,
-      "entry_price": 368.0,
-      "return_1d": 2.45,
-      "return_3d": -3.53,
-      "return_5d": -2.99
-    },
-    {
-      "date": "2026-10-31",
-      "ticker": "KRW-LINK",
-      "score": 7,
-      "entry_price": 15590.0,
-      "return_1d": -0.71,
-      "return_3d": -3.4,
-      "return_5d": -0.45
-    },
-    {
-      "date": "2026-10-31",
-      "ticker": "KRW-KERNEL",
-      "score": 7,
-      "entry_price": 68.2,
-      "return_1d": -8.65,
-      "return_3d": -14.08,
-      "return_5d": -11.29
-    },
-    {
-      "date": "2026-10-31",
-      "ticker": "KRW-TRUST",
-      "score": 7,
-      "entry_price": 73.7,
-      "return_1d": -8.96,
-      "return_3d": -2.85,
-      "return_5d": 10.58
-    },
-    {
       "date": "2026-11-01",
       "ticker": "KRW-STEEM",
       "score": 8,
@@ -1796,6 +1751,51 @@
       "ticker": "KRW-AUCTION",
       "score": 7,
       "entry_price": 2851.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "KRW-API3",
+      "score": 8,
+      "entry_price": 220.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "KRW-USDS",
+      "score": 8,
+      "entry_price": 3293.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "KRW-ONG",
+      "score": 8,
+      "entry_price": 70.7,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "KRW-CYBER",
+      "score": 8,
+      "entry_price": 254.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "KRW-VVV",
+      "score": 8,
+      "entry_price": 34820.0,
       "return_1d": null,
       "return_3d": null,
       "return_5d": null
