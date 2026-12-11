@@ -1,69 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-10-13",
-      "type": "bounce",
-      "ticker": "SAND",
-      "consecutive_red": 3,
-      "gain_pct": 81.2,
-      "rise_pct": 2.1,
-      "current_price": 82.7
-    },
-    {
-      "date": "2026-10-13",
-      "type": "bounce",
-      "ticker": "IMX",
-      "consecutive_red": 3,
-      "gain_pct": 37.7,
-      "rise_pct": 2.11,
-      "current_price": 242.0
-    },
-    {
-      "date": "2026-10-13",
-      "type": "bounce",
-      "ticker": "ATOM",
-      "consecutive_red": 3,
-      "gain_pct": 29.7,
-      "rise_pct": 0.2,
-      "current_price": 2459.0
-    },
-    {
-      "date": "2026-10-14",
-      "type": "bounce",
-      "ticker": "SOON",
-      "consecutive_red": 5,
-      "gain_pct": 75.7,
-      "rise_pct": 2.22,
-      "current_price": 415.0
-    },
-    {
-      "date": "2026-10-14",
-      "type": "bounce",
-      "ticker": "EDGE",
-      "consecutive_red": 4,
-      "gain_pct": 58.2,
-      "rise_pct": 4.93,
-      "current_price": 149.0
-    },
-    {
-      "date": "2026-10-14",
-      "type": "bounce",
-      "ticker": "ORCA",
-      "consecutive_red": 3,
-      "gain_pct": 68.8,
-      "rise_pct": 1.41,
-      "current_price": 2809.0
-    },
-    {
-      "date": "2026-10-14",
-      "type": "bounce",
-      "ticker": "ERA",
-      "consecutive_red": 3,
-      "gain_pct": 58.1,
-      "rise_pct": 0.23,
-      "current_price": 87.5
-    },
-    {
       "date": "2026-10-14",
       "type": "bounce",
       "ticker": "DOT",
@@ -1799,6 +1736,69 @@
       "gain_pct": 20.8,
       "rise_pct": 15.46,
       "current_price": 62.0
+    },
+    {
+      "date": "2026-12-11",
+      "type": "bounce",
+      "ticker": "ERA",
+      "consecutive_red": 4,
+      "gain_pct": 61.5,
+      "rise_pct": 2.47,
+      "current_price": 62.3
+    },
+    {
+      "date": "2026-12-11",
+      "type": "bounce",
+      "ticker": "STRAX",
+      "consecutive_red": 3,
+      "gain_pct": 65.6,
+      "rise_pct": 1.1,
+      "current_price": 7.37
+    },
+    {
+      "date": "2026-12-11",
+      "type": "bounce",
+      "ticker": "ZK",
+      "consecutive_red": 3,
+      "gain_pct": 44.9,
+      "rise_pct": 1.4,
+      "current_price": 7.94
+    },
+    {
+      "date": "2026-12-11",
+      "type": "bounce",
+      "ticker": "COMP",
+      "consecutive_red": 3,
+      "gain_pct": 36.6,
+      "rise_pct": 2.41,
+      "current_price": 14900.0
+    },
+    {
+      "date": "2026-12-11",
+      "type": "bounce",
+      "ticker": "CLEAR",
+      "consecutive_red": 3,
+      "gain_pct": 30.6,
+      "rise_pct": 4.71,
+      "current_price": 20.0
+    },
+    {
+      "date": "2026-12-11",
+      "type": "bounce",
+      "ticker": "SAFE",
+      "consecutive_red": 3,
+      "gain_pct": 22.4,
+      "rise_pct": 1.5,
+      "current_price": 81.4
+    },
+    {
+      "date": "2026-12-11",
+      "type": "bounce",
+      "ticker": "KAITO",
+      "consecutive_red": 3,
+      "gain_pct": 20.5,
+      "rise_pct": 2.61,
+      "current_price": 157.0
     }
   ]
 }
