@@ -1582,7 +1582,7 @@
       "entry_price": 194.0,
       "return_1d": -6.19,
       "return_3d": -8.25,
-      "return_5d": null
+      "return_5d": -3.61
     },
     {
       "date": "2026-12-09",
@@ -1591,7 +1591,7 @@
       "entry_price": 3.98,
       "return_1d": -13.57,
       "return_3d": -21.61,
-      "return_5d": null
+      "return_5d": -23.62
     },
     {
       "date": "2026-12-09",
@@ -1600,7 +1600,7 @@
       "entry_price": 52.6,
       "return_1d": -4.18,
       "return_3d": -6.46,
-      "return_5d": null
+      "return_5d": -6.08
     },
     {
       "date": "2026-12-09",
@@ -1609,7 +1609,7 @@
       "entry_price": 3269.0,
       "return_1d": -6.0,
       "return_3d": -16.92,
-      "return_5d": null
+      "return_5d": 9.67
     },
     {
       "date": "2026-12-09",
@@ -1618,7 +1618,7 @@
       "entry_price": 2851.0,
       "return_1d": -2.0,
       "return_3d": -3.75,
-      "return_5d": null
+      "return_5d": -6.45
     },
     {
       "date": "2026-12-10",
@@ -1671,7 +1671,7 @@
       "score": 8,
       "entry_price": 71.8,
       "return_1d": -3.76,
-      "return_3d": null,
+      "return_3d": -2.37,
       "return_5d": null
     },
     {
@@ -1680,7 +1680,7 @@
       "score": 7,
       "entry_price": 81.0,
       "return_1d": -5.19,
-      "return_3d": null,
+      "return_3d": -4.57,
       "return_5d": null
     },
     {
@@ -1689,7 +1689,7 @@
       "score": 7,
       "entry_price": 6340.0,
       "return_1d": 1.74,
-      "return_3d": null,
+      "return_3d": 4.1,
       "return_5d": null
     },
     {
@@ -1698,7 +1698,7 @@
       "score": 7,
       "entry_price": 158.0,
       "return_1d": -2.53,
-      "return_3d": null,
+      "return_3d": 0.0,
       "return_5d": null
     },
     {
@@ -1707,7 +1707,7 @@
       "score": 7,
       "entry_price": 72.4,
       "return_1d": -0.83,
-      "return_3d": null,
+      "return_3d": -4.7,
       "return_5d": null
     },
     {
@@ -1760,7 +1760,7 @@
       "ticker": "KRW-DATA",
       "score": 7,
       "entry_price": 83.1,
-      "return_1d": null,
+      "return_1d": 1.44,
       "return_3d": null,
       "return_5d": null
     },
@@ -1769,7 +1769,7 @@
       "ticker": "KRW-ETH",
       "score": 7,
       "entry_price": 2006000.0,
-      "return_1d": null,
+      "return_1d": -0.8,
       "return_3d": null,
       "return_5d": null
     },
@@ -1778,7 +1778,7 @@
       "ticker": "KRW-ENA",
       "score": 7,
       "entry_price": 136.0,
-      "return_1d": null,
+      "return_1d": 2.94,
       "return_3d": null,
       "return_5d": null
     },
@@ -1787,7 +1787,7 @@
       "ticker": "KRW-ETC",
       "score": 7,
       "entry_price": 6655.0,
-      "return_1d": null,
+      "return_1d": 0.38,
       "return_3d": null,
       "return_5d": null
     },
@@ -1796,7 +1796,7 @@
       "ticker": "KRW-DOGE",
       "score": 7,
       "entry_price": 65.6,
-      "return_1d": null,
+      "return_1d": -1.07,
       "return_3d": null,
       "return_5d": null
     }
