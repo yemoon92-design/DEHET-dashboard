@@ -1,51 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-11-05",
-      "ticker": "KRW-BEAM",
-      "score": 8,
-      "entry_price": 6.4,
-      "return_1d": -14.53,
-      "return_3d": -15.94,
-      "return_5d": -8.28
-    },
-    {
-      "date": "2026-11-05",
-      "ticker": "KRW-UP2",
-      "score": 8,
-      "entry_price": 81.2,
-      "return_1d": 8.99,
-      "return_3d": 10.1,
-      "return_5d": 5.91
-    },
-    {
-      "date": "2026-11-05",
-      "ticker": "KRW-LSK",
-      "score": 7,
-      "entry_price": 296.0,
-      "return_1d": -15.54,
-      "return_3d": -15.88,
-      "return_5d": -22.97
-    },
-    {
-      "date": "2026-11-05",
-      "ticker": "KRW-PEPE",
-      "score": 7,
-      "entry_price": 0.00679,
-      "return_1d": -2.06,
-      "return_3d": -1.62,
-      "return_5d": 2.95
-    },
-    {
-      "date": "2026-11-05",
-      "ticker": "KRW-FLUID",
-      "score": 7,
-      "entry_price": 3635.0,
-      "return_1d": -9.38,
-      "return_3d": -15.82,
-      "return_5d": -25.45
-    },
-    {
       "date": "2026-11-06",
       "ticker": "KRW-UP2",
       "score": 7,
@@ -1797,6 +1752,51 @@
       "score": 7,
       "entry_price": 87.7,
       "return_1d": -18.59,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "KRW-TRAC",
+      "score": 8,
+      "entry_price": 301.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "KRW-ALGO",
+      "score": 7,
+      "entry_price": 134.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "KRW-TRX",
+      "score": 7,
+      "entry_price": 379.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "KRW-CFG",
+      "score": 6,
+      "entry_price": 69.6,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "KRW-LA",
+      "score": 6,
+      "entry_price": 41.3,
+      "return_1d": null,
       "return_3d": null,
       "return_5d": null
     }
