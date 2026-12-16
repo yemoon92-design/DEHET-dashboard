@@ -1,51 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-11-06",
-      "ticker": "KRW-UP2",
-      "score": 7,
-      "entry_price": 88.0,
-      "return_1d": 9.77,
-      "return_3d": -3.64,
-      "return_5d": -12.95
-    },
-    {
-      "date": "2026-11-06",
-      "ticker": "KRW-BIRB",
-      "score": 7,
-      "entry_price": 135.0,
-      "return_1d": -0.74,
-      "return_3d": -10.37,
-      "return_5d": -17.78
-    },
-    {
-      "date": "2026-11-06",
-      "ticker": "KRW-ERA",
-      "score": 7,
-      "entry_price": 100.0,
-      "return_1d": 0.0,
-      "return_3d": 3.0,
-      "return_5d": 13.0
-    },
-    {
-      "date": "2026-11-06",
-      "ticker": "KRW-PEPE",
-      "score": 7,
-      "entry_price": 0.00663,
-      "return_1d": 2.26,
-      "return_3d": 4.07,
-      "return_5d": 10.11
-    },
-    {
-      "date": "2026-11-06",
-      "ticker": "KRW-ETH",
-      "score": 6,
-      "entry_price": 3039000.0,
-      "return_1d": 0.66,
-      "return_3d": -3.92,
-      "return_5d": -8.0
-    },
-    {
       "date": "2026-11-07",
       "ticker": "KRW-UP2",
       "score": 8,
@@ -1797,6 +1752,51 @@
       "score": 6,
       "entry_price": 41.3,
       "return_1d": 0.97,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "KRW-VTHO",
+      "score": 8,
+      "entry_price": 0.529,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "KRW-VVV",
+      "score": 8,
+      "entry_price": 33140.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "KRW-USDT",
+      "score": 7,
+      "entry_price": 1369.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "KRW-IMX",
+      "score": 7,
+      "entry_price": 101.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "KRW-ZRX",
+      "score": 7,
+      "entry_price": 88.1,
+      "return_1d": null,
       "return_3d": null,
       "return_5d": null
     }
