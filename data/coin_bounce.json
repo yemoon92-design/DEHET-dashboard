@@ -1,87 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-10-19",
-      "type": "bounce",
-      "ticker": "MET2",
-      "consecutive_red": 4,
-      "gain_pct": 37.7,
-      "rise_pct": 0.45,
-      "current_price": 451.0
-    },
-    {
-      "date": "2026-10-19",
-      "type": "bounce",
-      "ticker": "TRAC",
-      "consecutive_red": 4,
-      "gain_pct": 31.5,
-      "rise_pct": 2.24,
-      "current_price": 547.0
-    },
-    {
-      "date": "2026-10-20",
-      "type": "bounce",
-      "ticker": "POD",
-      "consecutive_red": 5,
-      "gain_pct": 100.4,
-      "rise_pct": 16.02,
-      "current_price": 840.0
-    },
-    {
-      "date": "2026-10-20",
-      "type": "bounce",
-      "ticker": "NXPC",
-      "consecutive_red": 4,
-      "gain_pct": 50.6,
-      "rise_pct": 1.92,
-      "current_price": 212.0
-    },
-    {
-      "date": "2026-10-20",
-      "type": "bounce",
-      "ticker": "BFC",
-      "consecutive_red": 4,
-      "gain_pct": 28.0,
-      "rise_pct": 0.66,
-      "current_price": 30.6
-    },
-    {
-      "date": "2026-10-20",
-      "type": "bounce",
-      "ticker": "OP",
-      "consecutive_red": 3,
-      "gain_pct": 25.3,
-      "rise_pct": 1.2,
-      "current_price": 169.0
-    },
-    {
-      "date": "2026-10-21",
-      "type": "bounce",
-      "ticker": "BLUR",
-      "consecutive_red": 5,
-      "gain_pct": 44.2,
-      "rise_pct": 0.78,
-      "current_price": 12.9
-    },
-    {
-      "date": "2026-10-21",
-      "type": "bounce",
-      "ticker": "ORCA",
-      "consecutive_red": 5,
-      "gain_pct": 27.7,
-      "rise_pct": 1.11,
-      "current_price": 2378.0
-    },
-    {
-      "date": "2026-10-23",
-      "type": "bounce",
-      "ticker": "BLUR",
-      "consecutive_red": 7,
-      "gain_pct": 44.2,
-      "rise_pct": 4.96,
-      "current_price": 12.7
-    },
-    {
       "date": "2026-10-24",
       "type": "bounce",
       "ticker": "DOOD",
@@ -1799,6 +1718,87 @@
       "gain_pct": 41.7,
       "rise_pct": 5.98,
       "current_price": 6290.0
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "HOME",
+      "consecutive_red": 7,
+      "gain_pct": 38.1,
+      "rise_pct": 1.48,
+      "current_price": 4.12
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "KITE",
+      "consecutive_red": 6,
+      "gain_pct": 36.4,
+      "rise_pct": 0.13,
+      "current_price": 79.6
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "BCH",
+      "consecutive_red": 5,
+      "gain_pct": 25.0,
+      "rise_pct": 2.03,
+      "current_price": 246600.0
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "CASHCAT",
+      "consecutive_red": 4,
+      "gain_pct": 56.6,
+      "rise_pct": 0.65,
+      "current_price": 61.9
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "ON",
+      "consecutive_red": 4,
+      "gain_pct": 23.0,
+      "rise_pct": 0.77,
+      "current_price": 91.5
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "KAVA",
+      "consecutive_red": 4,
+      "gain_pct": 20.0,
+      "rise_pct": 0.3,
+      "current_price": 33.6
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "AZTEC",
+      "consecutive_red": 3,
+      "gain_pct": 48.9,
+      "rise_pct": 2.94,
+      "current_price": 10.5
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "XPL",
+      "consecutive_red": 3,
+      "gain_pct": 30.7,
+      "rise_pct": 2.52,
+      "current_price": 32.6
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bounce",
+      "ticker": "XLM",
+      "consecutive_red": 3,
+      "gain_pct": 28.9,
+      "rise_pct": 0.64,
+      "current_price": 157.0
     }
   ]
 }
