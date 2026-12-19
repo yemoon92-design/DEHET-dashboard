@@ -1537,7 +1537,7 @@
       "entry_price": 3256.0,
       "return_1d": -4.27,
       "return_3d": -17.29,
-      "return_5d": null
+      "return_5d": -17.66
     },
     {
       "date": "2026-12-14",
@@ -1546,7 +1546,7 @@
       "entry_price": 37.8,
       "return_1d": 16.4,
       "return_3d": -7.14,
-      "return_5d": null
+      "return_5d": -3.7
     },
     {
       "date": "2026-12-14",
@@ -1555,7 +1555,7 @@
       "entry_price": 139.0,
       "return_1d": -3.6,
       "return_3d": 5.04,
-      "return_5d": null
+      "return_5d": 20.14
     },
     {
       "date": "2026-12-14",
@@ -1564,7 +1564,7 @@
       "entry_price": 90.6,
       "return_1d": 1.99,
       "return_3d": -8.61,
-      "return_5d": null
+      "return_5d": -4.86
     },
     {
       "date": "2026-12-14",
@@ -1573,7 +1573,7 @@
       "entry_price": 87.7,
       "return_1d": -18.59,
       "return_3d": -25.31,
-      "return_5d": null
+      "return_5d": -25.43
     },
     {
       "date": "2026-12-15",
@@ -1626,7 +1626,7 @@
       "score": 8,
       "entry_price": 0.529,
       "return_1d": -9.64,
-      "return_3d": null,
+      "return_3d": -7.18,
       "return_5d": null
     },
     {
@@ -1635,7 +1635,7 @@
       "score": 8,
       "entry_price": 33140.0,
       "return_1d": 4.8,
-      "return_3d": null,
+      "return_3d": 15.99,
       "return_5d": null
     },
     {
@@ -1644,7 +1644,7 @@
       "score": 7,
       "entry_price": 1369.0,
       "return_1d": -0.29,
-      "return_3d": null,
+      "return_3d": -0.95,
       "return_5d": null
     },
     {
@@ -1653,7 +1653,7 @@
       "score": 7,
       "entry_price": 101.0,
       "return_1d": -5.64,
-      "return_3d": null,
+      "return_3d": 1.98,
       "return_5d": null
     },
     {
@@ -1662,7 +1662,7 @@
       "score": 7,
       "entry_price": 88.1,
       "return_1d": 0.34,
-      "return_3d": null,
+      "return_3d": 1.93,
       "return_5d": null
     },
     {
@@ -1715,7 +1715,7 @@
       "ticker": "KRW-WLD",
       "score": 7,
       "entry_price": 308.0,
-      "return_1d": null,
+      "return_1d": 9.42,
       "return_3d": null,
       "return_5d": null
     },
@@ -1724,7 +1724,7 @@
       "ticker": "KRW-HUNT",
       "score": 7,
       "entry_price": 91.1,
-      "return_1d": null,
+      "return_1d": -1.21,
       "return_3d": null,
       "return_5d": null
     },
@@ -1733,7 +1733,7 @@
       "ticker": "KRW-AVNT",
       "score": 7,
       "entry_price": 75.1,
-      "return_1d": null,
+      "return_1d": 2.0,
       "return_3d": null,
       "return_5d": null
     },
@@ -1742,7 +1742,7 @@
       "ticker": "KRW-PIEVERSE",
       "score": 7,
       "entry_price": 5430.0,
-      "return_1d": null,
+      "return_1d": -0.74,
       "return_3d": null,
       "return_5d": null
     },
@@ -1751,7 +1751,7 @@
       "ticker": "KRW-MIRA",
       "score": 7,
       "entry_price": 36.6,
-      "return_1d": null,
+      "return_1d": -0.55,
       "return_3d": null,
       "return_5d": null
     },
