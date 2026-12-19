@@ -3,24 +3,6 @@
     {
       "date": "2026-10-25",
       "type": "bounce",
-      "ticker": "VVV",
-      "consecutive_red": 3,
-      "gain_pct": 28.9,
-      "rise_pct": 2.06,
-      "current_price": 33160.0
-    },
-    {
-      "date": "2026-10-25",
-      "type": "bounce",
-      "ticker": "CRV",
-      "consecutive_red": 3,
-      "gain_pct": 27.4,
-      "rise_pct": 0.85,
-      "current_price": 476.0
-    },
-    {
-      "date": "2026-10-25",
-      "type": "bounce",
       "ticker": "NEAR",
       "consecutive_red": 3,
       "gain_pct": 22.1,
@@ -1799,6 +1781,24 @@
       "gain_pct": 52.5,
       "rise_pct": 0.72,
       "current_price": 2794.0
+    },
+    {
+      "date": "2026-12-19",
+      "type": "bounce",
+      "ticker": "AHT",
+      "consecutive_red": 8,
+      "gain_pct": 85.2,
+      "rise_pct": 0.25,
+      "current_price": 0.808
+    },
+    {
+      "date": "2026-12-19",
+      "type": "bounce",
+      "ticker": "TAIKO",
+      "consecutive_red": 4,
+      "gain_pct": 161.2,
+      "rise_pct": 1.24,
+      "current_price": 65.3
     }
   ]
 }
