@@ -1,96 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-10-27",
-      "type": "bounce",
-      "ticker": "NCT",
-      "consecutive_red": 3,
-      "gain_pct": 90.4,
-      "rise_pct": 6.84,
-      "current_price": 12.5
-    },
-    {
-      "date": "2026-10-27",
-      "type": "bounce",
-      "ticker": "ARK",
-      "consecutive_red": 3,
-      "gain_pct": 43.6,
-      "rise_pct": 0.94,
-      "current_price": 214.0
-    },
-    {
-      "date": "2026-10-27",
-      "type": "bounce",
-      "ticker": "WET",
-      "consecutive_red": 3,
-      "gain_pct": 26.2,
-      "rise_pct": 0.31,
-      "current_price": 64.9
-    },
-    {
-      "date": "2026-10-28",
-      "type": "bounce",
-      "ticker": "WLD",
-      "consecutive_red": 7,
-      "gain_pct": 26.7,
-      "rise_pct": 1.2,
-      "current_price": 592.0
-    },
-    {
-      "date": "2026-10-28",
-      "type": "bounce",
-      "ticker": "THETA",
-      "consecutive_red": 7,
-      "gain_pct": 21.0,
-      "rise_pct": 1.67,
-      "current_price": 244.0
-    },
-    {
-      "date": "2026-10-28",
-      "type": "bounce",
-      "ticker": "CRV",
-      "consecutive_red": 6,
-      "gain_pct": 27.4,
-      "rise_pct": 1.11,
-      "current_price": 457.0
-    },
-    {
-      "date": "2026-10-28",
-      "type": "bounce",
-      "ticker": "MEW",
-      "consecutive_red": 3,
-      "gain_pct": 25.5,
-      "rise_pct": 0.35,
-      "current_price": 0.579
-    },
-    {
-      "date": "2026-10-28",
-      "type": "bounce",
-      "ticker": "TAIKO",
-      "consecutive_red": 3,
-      "gain_pct": 20.0,
-      "rise_pct": 1.89,
-      "current_price": 108.0
-    },
-    {
-      "date": "2026-10-29",
-      "type": "bounce",
-      "ticker": "B3",
-      "consecutive_red": 4,
-      "gain_pct": 41.9,
-      "rise_pct": 5.66,
-      "current_price": 0.915
-    },
-    {
-      "date": "2026-10-30",
-      "type": "bounce",
-      "ticker": "IRYS",
-      "consecutive_red": 6,
-      "gain_pct": 2660.7,
-      "rise_pct": 1.74,
-      "current_price": 29.3
-    },
-    {
       "date": "2026-10-31",
       "type": "bounce",
       "ticker": "T",
@@ -1799,6 +1709,96 @@
       "gain_pct": 153.5,
       "rise_pct": 0.84,
       "current_price": 597.0
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "CFX",
+      "consecutive_red": 6,
+      "gain_pct": 237.6,
+      "rise_pct": 0.78,
+      "current_price": 38.6
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "FLOCK",
+      "consecutive_red": 3,
+      "gain_pct": 43.9,
+      "rise_pct": 0.3,
+      "current_price": 33.8
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "AVNT",
+      "consecutive_red": 3,
+      "gain_pct": 41.7,
+      "rise_pct": 1.03,
+      "current_price": 68.8
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "FLUID",
+      "consecutive_red": 3,
+      "gain_pct": 40.7,
+      "rise_pct": 1.77,
+      "current_price": 1494.0
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "AXL",
+      "consecutive_red": 3,
+      "gain_pct": 35.1,
+      "rise_pct": 0.95,
+      "current_price": 31.9
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "DRV",
+      "consecutive_red": 3,
+      "gain_pct": 32.4,
+      "rise_pct": 2.6,
+      "current_price": 434.0
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "RAY",
+      "consecutive_red": 3,
+      "gain_pct": 28.6,
+      "rise_pct": 0.24,
+      "current_price": 1645.0
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "CARV",
+      "consecutive_red": 3,
+      "gain_pct": 21.8,
+      "rise_pct": 0.74,
+      "current_price": 27.1
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "MEME2",
+      "consecutive_red": 3,
+      "gain_pct": 21.8,
+      "rise_pct": 0.67,
+      "current_price": 0.451
+    },
+    {
+      "date": "2026-12-22",
+      "type": "bounce",
+      "ticker": "TRAC",
+      "consecutive_red": 3,
+      "gain_pct": 21.7,
+      "rise_pct": 2.96,
+      "current_price": 278.0
     }
   ]
 }
