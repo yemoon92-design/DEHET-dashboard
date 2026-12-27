@@ -3,15 +3,6 @@
     {
       "date": "2026-11-02",
       "type": "bounce",
-      "ticker": "KMNO",
-      "consecutive_red": 6,
-      "gain_pct": 31.6,
-      "rise_pct": 0.23,
-      "current_price": 43.6
-    },
-    {
-      "date": "2026-11-02",
-      "type": "bounce",
       "ticker": "ELSA",
       "consecutive_red": 4,
       "gain_pct": 66.2,
@@ -1799,6 +1790,15 @@
       "gain_pct": 72.8,
       "rise_pct": 1.47,
       "current_price": 276.0
+    },
+    {
+      "date": "2026-12-27",
+      "type": "bounce",
+      "ticker": "ZK",
+      "consecutive_red": 3,
+      "gain_pct": 20.5,
+      "rise_pct": 0.49,
+      "current_price": 8.17
     }
   ]
 }
