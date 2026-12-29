@@ -1,96 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-11-02",
-      "type": "bounce",
-      "ticker": "SOON",
-      "consecutive_red": 3,
-      "gain_pct": 37.4,
-      "rise_pct": 0.81,
-      "current_price": 372.0
-    },
-    {
-      "date": "2026-11-02",
-      "type": "bounce",
-      "ticker": "ZIL",
-      "consecutive_red": 3,
-      "gain_pct": 22.5,
-      "rise_pct": 1.1,
-      "current_price": 2.76
-    },
-    {
-      "date": "2026-11-03",
-      "type": "bounce",
-      "ticker": "ERA",
-      "consecutive_red": 7,
-      "gain_pct": 91.3,
-      "rise_pct": 10.97,
-      "current_price": 95.1
-    },
-    {
-      "date": "2026-11-03",
-      "type": "bounce",
-      "ticker": "MANTRA",
-      "consecutive_red": 4,
-      "gain_pct": 42.5,
-      "rise_pct": 2.22,
-      "current_price": 5.52
-    },
-    {
-      "date": "2026-11-03",
-      "type": "bounce",
-      "ticker": "IRYS",
-      "consecutive_red": 3,
-      "gain_pct": 96.9,
-      "rise_pct": 7.04,
-      "current_price": 28.9
-    },
-    {
-      "date": "2026-11-03",
-      "type": "bounce",
-      "ticker": "DOS",
-      "consecutive_red": 3,
-      "gain_pct": 24.8,
-      "rise_pct": 0.38,
-      "current_price": 262.0
-    },
-    {
-      "date": "2026-11-04",
-      "type": "bounce",
-      "ticker": "LSK",
-      "consecutive_red": 3,
-      "gain_pct": 103.8,
-      "rise_pct": 3.77,
-      "current_price": 248.0
-    },
-    {
-      "date": "2026-11-06",
-      "type": "bounce",
-      "ticker": "LA",
-      "consecutive_red": 3,
-      "gain_pct": 25.6,
-      "rise_pct": 2.86,
-      "current_price": 79.0
-    },
-    {
-      "date": "2026-11-08",
-      "type": "bounce",
-      "ticker": "BMT",
-      "consecutive_red": 3,
-      "gain_pct": 57.9,
-      "rise_pct": 6.47,
-      "current_price": 32.9
-    },
-    {
-      "date": "2026-11-08",
-      "type": "bounce",
-      "ticker": "LSK",
-      "consecutive_red": 3,
-      "gain_pct": 37.0,
-      "rise_pct": 1.22,
-      "current_price": 249.0
-    },
-    {
       "date": "2026-11-09",
       "type": "bounce",
       "ticker": "LA",
@@ -1799,6 +1709,96 @@
       "gain_pct": 22.4,
       "rise_pct": 0.47,
       "current_price": 214.0
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "SPK",
+      "consecutive_red": 5,
+      "gain_pct": 42.4,
+      "rise_pct": 4.66,
+      "current_price": 20.2
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "STRK",
+      "consecutive_red": 4,
+      "gain_pct": 87.6,
+      "rise_pct": 1.77,
+      "current_price": 74.8
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "MMT",
+      "consecutive_red": 4,
+      "gain_pct": 60.9,
+      "rise_pct": 2.16,
+      "current_price": 189.0
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "ENA",
+      "consecutive_red": 4,
+      "gain_pct": 45.6,
+      "rise_pct": 0.6,
+      "current_price": 168.0
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "KERNEL",
+      "consecutive_red": 4,
+      "gain_pct": 32.1,
+      "rise_pct": 1.58,
+      "current_price": 57.7
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "O",
+      "consecutive_red": 4,
+      "gain_pct": 30.8,
+      "rise_pct": 1.88,
+      "current_price": 217.0
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "DATA",
+      "consecutive_red": 4,
+      "gain_pct": 29.9,
+      "rise_pct": 2.2,
+      "current_price": 78.8
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "VET",
+      "consecutive_red": 4,
+      "gain_pct": 24.8,
+      "rise_pct": 1.27,
+      "current_price": 5.57
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "MNT",
+      "consecutive_red": 4,
+      "gain_pct": 21.8,
+      "rise_pct": 1.59,
+      "current_price": 255.0
+    },
+    {
+      "date": "2026-12-29",
+      "type": "bounce",
+      "ticker": "POWR",
+      "consecutive_red": 3,
+      "gain_pct": 57.7,
+      "rise_pct": 0.19,
+      "current_price": 53.9
     }
   ]
 }
