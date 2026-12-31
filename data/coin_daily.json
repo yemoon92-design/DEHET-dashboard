@@ -1,51 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-11-21",
-      "ticker": "KRW-ENSO",
-      "score": 7,
-      "entry_price": 681.0,
-      "return_1d": 5.43,
-      "return_3d": -17.77,
-      "return_5d": -18.65
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "KRW-BLUR",
-      "score": 7,
-      "entry_price": 13.6,
-      "return_1d": -8.82,
-      "return_3d": 1.47,
-      "return_5d": 14.71
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "KRW-POKT",
-      "score": 7,
-      "entry_price": 7.6,
-      "return_1d": -0.92,
-      "return_3d": -4.74,
-      "return_5d": -1.84
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "KRW-USDT",
-      "score": 6,
-      "entry_price": 1382.0,
-      "return_1d": -1.01,
-      "return_3d": -1.45,
-      "return_5d": -1.74
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "KRW-SNT",
-      "score": 6,
-      "entry_price": 7.78,
-      "return_1d": -2.06,
-      "return_3d": -4.63,
-      "return_5d": -5.01
-    },
-    {
       "date": "2026-11-22",
       "ticker": "KRW-BEAM",
       "score": 8,
@@ -1796,6 +1751,51 @@
       "ticker": "KRW-JST",
       "score": 7,
       "entry_price": 253.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "KRW-QUID",
+      "score": 7,
+      "entry_price": 50.2,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "KRW-SUI",
+      "score": 7,
+      "entry_price": 772.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "KRW-DRV",
+      "score": 7,
+      "entry_price": 440.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "KRW-LINK",
+      "score": 7,
+      "entry_price": 10520.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "KRW-ZRO",
+      "score": 7,
+      "entry_price": 799.0,
       "return_1d": null,
       "return_3d": null,
       "return_5d": null
