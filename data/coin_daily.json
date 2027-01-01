@@ -1,51 +1,6 @@
 {
   "recommendations": [
     {
-      "date": "2026-11-22",
-      "ticker": "KRW-BEAM",
-      "score": 8,
-      "entry_price": 4.74,
-      "return_1d": 1.69,
-      "return_3d": -6.33,
-      "return_5d": -6.33
-    },
-    {
-      "date": "2026-11-22",
-      "ticker": "KRW-ELSA",
-      "score": 7,
-      "entry_price": 95.3,
-      "return_1d": 40.61,
-      "return_3d": 7.03,
-      "return_5d": 41.66
-    },
-    {
-      "date": "2026-11-22",
-      "ticker": "KRW-UP2",
-      "score": 7,
-      "entry_price": 64.3,
-      "return_1d": -4.67,
-      "return_3d": -12.13,
-      "return_5d": -13.37
-    },
-    {
-      "date": "2026-11-22",
-      "ticker": "KRW-ENSO",
-      "score": 6,
-      "entry_price": 696.0,
-      "return_1d": -6.03,
-      "return_3d": -23.56,
-      "return_5d": -22.7
-    },
-    {
-      "date": "2026-11-22",
-      "ticker": "KRW-BLUR",
-      "score": 6,
-      "entry_price": 12.5,
-      "return_1d": 4.8,
-      "return_3d": 12.8,
-      "return_5d": 12.0
-    },
-    {
       "date": "2026-11-23",
       "ticker": "KRW-ELSA",
       "score": 7,
@@ -1796,6 +1751,51 @@
       "ticker": "KRW-ZRO",
       "score": 7,
       "entry_price": 799.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "KRW-TRUST",
+      "score": 7,
+      "entry_price": 91.2,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "KRW-AHT",
+      "score": 7,
+      "entry_price": 0.682,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "KRW-TAIKO",
+      "score": 7,
+      "entry_price": 61.0,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "KRW-CKB",
+      "score": 7,
+      "entry_price": 1.69,
+      "return_1d": null,
+      "return_3d": null,
+      "return_5d": null
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "KRW-PIEVERSE",
+      "score": 7,
+      "entry_price": 5720.0,
       "return_1d": null,
       "return_3d": null,
       "return_5d": null
